@@ -12,6 +12,15 @@ Cleaned Data: The final cleaned dataset (88 records)
 
 Notes: Full explanation of every cleaning step
 
+Before - Raw Data
+
+![Raw Data](Raw%20Sales%20Data.png)
+
+After - Cleaned Data
+
+![Cleaned Data](Cleaned%20Data.png)
+
+
 Problems Found and Fixed
 
 1. Duplicate Records
